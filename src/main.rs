@@ -1,3 +1,5 @@
+mod day_one;
+
 fn main() {
-    println!("Hello, world!");
+    day_one::question_1();
 }
